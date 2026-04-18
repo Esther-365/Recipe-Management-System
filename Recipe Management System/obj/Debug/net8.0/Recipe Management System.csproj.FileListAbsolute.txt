@@ -1,0 +1,15 @@
+C:\C_Sharp\Recipe Management System\Recipe Management System\bin\Debug\net8.0\Recipe Management System.exe
+C:\C_Sharp\Recipe Management System\Recipe Management System\bin\Debug\net8.0\Recipe Management System.deps.json
+C:\C_Sharp\Recipe Management System\Recipe Management System\bin\Debug\net8.0\Recipe Management System.runtimeconfig.json
+C:\C_Sharp\Recipe Management System\Recipe Management System\bin\Debug\net8.0\Recipe Management System.dll
+C:\C_Sharp\Recipe Management System\Recipe Management System\bin\Debug\net8.0\Recipe Management System.pdb
+C:\C_Sharp\Recipe Management System\Recipe Management System\obj\Debug\net8.0\Recipe Management System.GeneratedMSBuildEditorConfig.editorconfig
+C:\C_Sharp\Recipe Management System\Recipe Management System\obj\Debug\net8.0\Recipe Management System.AssemblyInfoInputs.cache
+C:\C_Sharp\Recipe Management System\Recipe Management System\obj\Debug\net8.0\Recipe Management System.AssemblyInfo.cs
+C:\C_Sharp\Recipe Management System\Recipe Management System\obj\Debug\net8.0\Recipe Management System.csproj.CoreCompileInputs.cache
+C:\C_Sharp\Recipe Management System\Recipe Management System\obj\Debug\net8.0\Recipe Management System.sourcelink.json
+C:\C_Sharp\Recipe Management System\Recipe Management System\obj\Debug\net8.0\Recipe Management System.dll
+C:\C_Sharp\Recipe Management System\Recipe Management System\obj\Debug\net8.0\refint\Recipe Management System.dll
+C:\C_Sharp\Recipe Management System\Recipe Management System\obj\Debug\net8.0\Recipe Management System.pdb
+C:\C_Sharp\Recipe Management System\Recipe Management System\obj\Debug\net8.0\Recipe Management System.genruntimeconfig.cache
+C:\C_Sharp\Recipe Management System\Recipe Management System\obj\Debug\net8.0\ref\Recipe Management System.dll
